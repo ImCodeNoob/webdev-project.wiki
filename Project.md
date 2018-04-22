@@ -1,95 +1,81 @@
-##CS5610 Project  
-GitHub Link:  https://github.com/ImCodeNoob/webdev-project
-Heroku Link:  
-  
-###Project Description  
-***
-This is a course website that allow student and professor to add, edit and rate courses.  
-Our website contains 4 kinds of users: Student, Professor, Admin, Guest.  
+##CS5610 Project
+GitHub Link: https://github.com/ImCodeNoob/webdev-project Heroku Link: https://webdev-project-wufeiyue.herokuapp.com
 
-###User Info  
-***
-Admin:  admin is able to manage all the users. 
-username: admin
-password: admin  
+###Project Description
 
-Guest: guest can view homepage, and this school's top courses that are rated by students  
-Guest doesn't need to login  
+This is a course website that allow student and professor to add, edit and rate courses.
+Our website contains 4 kinds of users: Student, Professor, Admin, Guest.
 
-Professor: professor can view, add, edit, delete their courses  
-username: bob   
-password: bob  
+###User Info
 
-Student: student can view, add, delete, rate their courses.  
-username: alice  
-password: alice  
+Admin: admin is able to manage all the users. username: admin password: admin
 
-###Project Components   
-*** 
-#####Homepage: // homepage link here  
-In the homepage, there is a description about our school, a calender, and google map(which is our third party API). It shows the location of our school. It will directs you to google map when you click 'directions'. User can choose to login, register or view top rated courses without login.  
+Guest: guest can view homepage, and this school's top courses that are rated by students
+Guest doesn't need to login
 
-#####Login: // login link here  
-In the login page, user need to choose their login type: student, professor or admin and then type the username and password to login. User can also login with his/her facebook account. If user choose to login with facebook, they can only login as stundet.
+Professor: professor can view, add, edit, delete their courses
+username: bob
+password: bob
 
-#####Register: // register link here  
-The register page is for the first time user to register their account. User needs to choose the user type: admin, student, professor, then type their basic info to register.  
+Student: student can view, add, delete, rate their courses.
+username: alice
+password: alice
 
-#####Top Courses: // top courses link here  
-User can view top courses without login. The page shows courses and their average rating, which can help student to register new course for the following semester.  
+###Project Components
 
-#####Admin dashboard: // admin dashboard link here  
-In this page, admin have several buttons. These buttons can direct admin to 'edit professors', 'edit students', 'edit personal info', and 'logout' respectively.  Edit personal info will direct admin to (******edit personal info link) to edit admin's info.
+#####Homepage: https://webdev-project-wufeiyue.herokuapp.com In the homepage, there is a description about our school, a calender, and google map(which is our third party API). It shows the location of our school. It will directs you to google map when you click 'directions'. User can choose to login, register or view top rated courses without login.
 
-#####Edit professor: // edit professor link here  
-This page will list all professor users info. Admin is able to edit professor's info, delete this user, or add a new professor(*******add new professor link here)
+#####Login: https://webdev-project-wufeiyue.herokuapp.com/login In the login page, user need to choose their login type: student, professor or admin and then type the username and password to login. User can also login with his/her facebook account. If user choose to login with facebook, they can only login as stundet.
 
-#####Edit students: // edit student link here  
-This page will list all student users info. Admin is able to edit student's info, delete this user, or add a new student (*******add new student link here)  
+#####Register: https://webdev-project-wufeiyue.herokuapp.com/register The register page is for the first time user to register their account. User needs to choose the user type: admin, student, professor, then type their basic info to register.
 
-#####Professor dashboard: // professor dashboard link  
-Professor has buttons that can direct professor to his/her course list, add new course page, or logout  
+#####Top Courses: https://webdev-project-wufeiyue.herokuapp.com/topcourses
+User can view top courses without login. The page shows courses and their average rating, which can help student to register new course for the following semester.
 
-#####Course list: //student/professor course list link  
-This page lists professor or student's all courses. It also allows them to add new course. Professor can edit course. Student can rate course. (**** rating link)  
+#####Admin dashboard: https://webdev-project-wufeiyue.herokuapp.com/admin In this page, admin have several buttons. These buttons can direct admin to 'edit professors', 'edit students', 'edit personal info', and 'logout' respectively. Edit personal info will direct admin to (******edit personal info https://webdev-project-wufeiyue.herokuapp.com/admin/edit) to edit admin's info.
 
-#####Widget list: // student,widget list link. 
-Professor can add/edit header, image, youtube, html to his course to decribe the course vividly. Student can view the course's widget list.  
+#####Edit professor: https://webdev-project-wufeiyue.herokuapp.com/admin/professor This page will list all professor users info. Admin is able to edit professor's info, delete this user, or add a new professor(*******add new professor https://webdev-project-wufeiyue.herokuapp.com/admin/professor/new)
 
+#####Edit students: https://webdev-project-wufeiyue.herokuapp.com/admin/student
+This page will list all student users info. Admin is able to edit student's info, delete this user, or add a new student (*******add new student https://webdev-project-wufeiyue.herokuapp.com/admin/student/new)
 
-###Guidence on Using This Application
-#####View Assignment:
-View our assignment through the left bottom corner link in the homepage.  
+#####Professor dashboard: https://webdev-project-wufeiyue.herokuapp.com/professor
+Professor has buttons that can direct professor to his/her course list, add new course page, or logout
 
-##### View top courses:  
-View top courses through the right top corner link in the homepage  
- 
-#####Login/Regitser:   
-Using existing user to login or register a new user from the right top corner in the homepage. Using existing admin username and password to login as admin.  
+#####Course list: professor: https://webdev-project-wufeiyue.herokuapp.com/professor/courses student: https://webdev-project-wufeiyue.herokuapp.com/student/courses This page lists professor or student's all courses. It also allows them to add new course. Professor can edit course. Student can rate course. (**** rating link)
 
-##### Edit User:  
-Admin can choose edit admin or student or professor's profile in admin's dashboard.  
-It will jump to a new page when you edit your personal info. All the information will be updated after you click the 'update' button. You can also delete yourself.  
-When you choose edit students/professors, a new page will show all the user's info. There will be a window poped up after you click 'edit' button. All the changes will be saved when you click 'save changes', at the same time, the edit window will be closed, and you will see the changes in the current page. You can also delete users.  
+#####Widget list: // student,widget list link. Professor can add/edit header, image, youtube, html to his course to decribe the course vividly. Student can view the course's widget list.
 
-##### Add Couse:  
-As a professor or student, add your courses through the button in your dashboard after your login.  
+###Guidence on Using This Application #####View Assignment: View our assignment through the left bottom corner link in the homepage.
 
-##### Edit Couse:
-Professor has the edit button in your course list page. Clike 'edit' to edit course info.  
+View top courses:
+View top courses through the right top corner link in the homepage
 
-##### Delete Course:
+#####Login/Regitser:
+Using existing user to login or register a new user from the right top corner in the homepage. Using existing admin username and password to login as admin.
+
+Edit User:
+Admin can choose edit admin or student or professor's profile in admin's dashboard.
+It will jump to a new page when you edit your personal info. All the information will be updated after you click the 'update' button. You can also delete yourself.
+When you choose edit students/professors, a new page will show all the user's info. There will be a window poped up after you click 'edit' button. All the changes will be saved when you click 'save changes', at the same time, the edit window will be closed, and you will see the changes in the current page. You can also delete users.
+
+Add Couse:
+As a professor or student, add your courses through the button in your dashboard after your login.
+
+Edit Couse:
+Professor has the edit button in your course list page. Clike 'edit' to edit course info.
+
+Delete Course:
 Professor and Student can delete their couses in course list page. When professor delete a couse, the course will also be deleted from the student's course list if the student added this course before.
 
-##### Rate Course:
+Rate Course:
 Student can see rate course option in his/her course list page. In the rating page, student can use slide bar to rate this course.
 
-##### Add Widget:  
-Professor can add widget by clicking the course name in the course list page. It will directs you to the widget list page. Clicking '+' button in the right top corner, the next page asks you to choose a widget type, then direct you to the corresponding widget type creating page. After you create the widget, it will show in the widget list page.  
+Add Widget:
+Professor can add widget by clicking the course name in the course list page. It will directs you to the widget list page. Clicking '+' button in the right top corner, the next page asks you to choose a widget type, then direct you to the corresponding widget type creating page. After you create the widget, it will show in the widget list page.
 
-##### View Widget
+View Widget
 Professor and student can view course widget by clicking the course name in their couse list page.
 
-##### Image Widget:  
-Image widget allows professor to upload a image vy upload button. Professor can also choose from flickr. Clicking update button to upload page from flickr. 
-
+Image Widget:
+Image widget allows professor to upload a image vy upload button. Professor can also choose from flickr. Clicking update button to upload page from flickr.
